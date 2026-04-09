@@ -1,3 +1,31 @@
+
+My Code is on this directory 
+scratch\2105158.cc
+
+To run and test please use these commands:
+demo run:
+./ns3 run "scratch/2105158 --demo" 2>&1
+
+Default run (20 nodes, 10 messages, shows per-packet logs):
+./ns3 run "scratch/2105158" 2>&1
+
+# Vary NEP size (like Fig 7a) 
+./ns3 run "scratch/2105158 --nNodes=50 --nMessages=20 --pnMaxNum=10 --quiet=true" 2>&1
+
+# Vary speed (like Fig 7b)
+./ns3 run "scratch/2105158 --nNodes=50 --speedMax=10 --quiet=true" 2>&1
+
+# Vary SCR setting
+./ns3 run "scratch/2105158 --scrXnum=1 --scrXden=3 --scrYnum=2 --scrYden=3 --quiet=true" 2>&1
+
+# Small test with logs visible
+./ns3 run "scratch/2105158 --nNodes=10 --nMessages=3 --areaSize=50" 2>&1
+
+# Static 802.11 experiment with energy
+./ns3 run "scratch/2105158 --nNodes=30 --speedMax=0 --enableEnergy=true --nFlows=5 --quiet=true" 2>&1
+
+
+
 # The Network Simulator, Version 3
 
 [![codecov](https://codecov.io/gh/nsnam/ns-3-dev-git/branch/master/graph/badge.svg)](https://codecov.io/gh/nsnam/ns-3-dev-git/branch/master/)
